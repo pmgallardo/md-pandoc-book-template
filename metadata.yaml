@@ -1,0 +1,20 @@
+# SPDX-FileCopyrightText: 2026 Pablo Gallardo <pmgallardo@usal.es>
+
+# SPDX-License-Identifier: CC0-1.0
+
+title: "Title"
+author: "Pablo Gallardo"
+rights: "CC0-1.0"
+lang: en
+
+documentclass: book
+# Establish a table of contents
+toc: true
+toc-depth: 2
+# Enable numbered headings
+numbersections: true
+
+# Enable to use index with Latexmk
+header-includes:
+  - \usepackage{makeidx}
+  - \makeindex

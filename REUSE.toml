@@ -1,0 +1,10 @@
+version = 1
+
+[[annotations]]
+path = [
+  "**/*.txt",
+  "**/*.json",
+  "**/*.pdf"
+]
+SPDX-FileCopyrightText = "Pablo Gallardo <pmgallardo@usal.es>"
+SPDX-License-Identifier = "CC0-1.0"
