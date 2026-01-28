@@ -4,9 +4,9 @@ SPDX-FileCopyrightText: 2026 Pablo Gallardo <pmgallardo@usal.es>
 SPDX-License-Identifier: CC0-1.0
 -->
 
-# md_pandoc_book_template
+# Book Template in Markdown + Pandoc
 
-You can find a template for writing a book in Markdown and building it with Pandoc.
+This repo offers a template for writing a book in Markdown and building it with Pandoc.
 
 It includes the main features of a technical book:
 
@@ -15,7 +15,7 @@ It includes the main features of a technical book:
 - Cross-chapter references
 - Index
 
-You should change this text with your own notes.
+You may change this text with your own notes.
 
 ## License
 
